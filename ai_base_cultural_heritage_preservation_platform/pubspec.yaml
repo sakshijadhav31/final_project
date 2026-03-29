@@ -1,0 +1,52 @@
+name: ai_base_cultural_heritage_preservation_platform
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  permission_handler: ^12.0.1
+
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.6.0
+  firebase_auth: ^6.3.0
+  cloud_firestore: ^6.2.0
+  firebase_storage: ^13.2.0
+  vector_math: ^2.1.4
+  flutter_tts: ^4.2.5
+  google_sign_in: ^6.2.1
+  model_viewer_plus: ^1.7.0
+  file_picker: ^10.3.7
+  razorpay_flutter: ^1.4.0
+  http: ^1.2.1
+  url_launcher: ^6.1.12
+  intl: ^0.20.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  geolocator: ^13.0.1
+
+dependency_overrides:
+  permission_handler_android: ^13.0.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/taj1.jpg
+    - assets/raigad.jpg
+    - assets/hampi.jpg
+    - assets/hampi2.jpg
+    - assets/hampi3.jpg
+    - assets/google.png
+    - assets/red_fort.jpg
+    - assets/red_fort2.jpg
+    - assets/red_fort3.jpg
